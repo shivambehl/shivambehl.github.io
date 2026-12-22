@@ -1,86 +1,48 @@
 <!DOCTYPE html>
-<html lang="en-us">
+<html lang="en">
 <head>
-  <link rel="preload" href="/lib/font-awesome/webfonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="/lib/font-awesome/webfonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="/lib/font-awesome/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <link rel="preload" href="/lib/JetBrainsMono/web/woff2/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
-  <script type="text/javascript" src="https://latest.cactus.chat/cactus.js"></script>
-  <link rel="stylesheet" href="https://latest.cactus.chat/style.css" type="text/css">
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title>Writing · Shivam Behl</title>
-  <link rel = 'canonical' href = 'https://shivambehl.github.io/posts/'>
-  <meta name="description" content="Technical writing by Shivam Behl on concurrency, parallelism, Go profiling, and backend engineering.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="all,follow">
-  <meta name="googlebot" content="index,follow,snippet,archive">
-  <meta property="og:title" content="Writing · Shivam Behl" />
-<meta property="og:description" content="Technical writing on concurrency, parallelism, Go profiling, and backend engineering." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://shivambehl.github.io/posts/" />
-
-
-  <meta name="twitter:card" content="summary"/>
-<meta name="twitter:title" content="Writing · Shivam Behl"/>
-<meta name="twitter:description" content="Technical writing on concurrency, parallelism, Go profiling, and backend engineering."/>
-
-
-
-
-
-
-  <link rel="stylesheet" href="/css/styles.df5c496e8f896b267ab9a529028ce8e25a7ecdc58e041116e567dd71d891c460948756b04603ec9b444daa8233f43e9ef2efa8a9430f26a44490876e952b4c0a.css">
-  <link rel="stylesheet" href="/css/modern.css">
-
-
-
-
-    <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-    <![endif]-->
-
-
-
-<link rel="icon" type="image/png" href="https://shivambehl.github.io/images/favicon.ico" />
-
-
-
+  <title>Writing · Shivam Behl</title>
+  <meta name="description" content="Technical writing by Shivam Behl on concurrency, parallelism, Go profiling, and backend engineering.">
+  <link rel="canonical" href="https://shivambehl.github.io/posts/">
+  <link rel="describedby" type="text/markdown" href="/llms.txt">
+  <meta property="og:title" content="Writing · Shivam Behl">
+  <meta property="og:description" content="Technical writing on concurrency, parallelism, Go profiling, and backend engineering.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shivambehl.github.io/posts/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Writing · Shivam Behl">
+  <meta name="twitter:description" content="Technical writing on concurrency, parallelism, Go profiling, and backend engineering.">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/images/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/css/site.css">
+  
 </head>
-
-<body class="max-width mx-auto px3 ltr">
-  <div class="content index py4">
-
+<body class="max-width mx-auto px3">
+  <div class="content py4">
     <header id="header">
-  <a href="https://shivambehl.github.io/">
-
-    <div id="logo" style="background-image: url(https://shivambehl.github.io/images/logo.png)"></div>
-
-  <div id="title">
-    <h1>Shivam Behl</h1>
-  </div>
+  <a class="header-brand" href="/">
+    <div id="logo" style="background-image: url(/images/logo.png)"></div>
+    <div id="title">
+      <h1>Shivam Behl</h1>
+    </div>
   </a>
-  <div id="nav">
+  <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+    <svg class="nav-toggle__icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M4 7h16v2H4V7zm0 4h16v2H4v-2zm0 4h16v2H4v-2z"/>
+    </svg>
+  </button>
+  <nav id="site-nav" aria-label="Primary">
     <ul>
-      <li class="icon">
-        <a href="#" aria-label="Menu"><i class="fas fa-bars fa-2x" aria-hidden="true"></i></a>
-      </li>
-
-        <li><a href="/">Home</a></li>
-
-        <li><a href="/about">Portfolio</a></li>
-
-        <li><a href="/posts">Posts</a></li>
-
+      <li><a href="/">Home</a></li>
+      <li><a href="/about/">Portfolio</a></li>
+      <li><a href="/posts/" aria-current="page">Posts</a></li>
     </ul>
-  </div>
+  </nav>
 </header>
 
-
-
-
-<main class="writing-index" aria-labelledby="writing-title">
+    <main class="writing-index" aria-labelledby="writing-title">
   <section class="portfolio-intro">
     <p class="section-kicker">Writing</p>
     <h2 id="writing-title">Notes from building systems.</h2>
@@ -102,31 +64,22 @@
   </section>
 </main>
 
-
     <footer id="footer">
   <div class="footer-left">
-    Copyright  &copy; 2021  Shivam Behl
+    Copyright © <span data-year>2026</span> Shivam Behl
   </div>
   <div class="footer-right">
-    <nav>
+    <nav aria-label="Footer">
       <ul>
-
         <li><a href="/">Home</a></li>
-
-        <li><a href="/about">Portfolio</a></li>
-
-        <li><a href="/posts">Posts</a></li>
-
+        <li><a href="/about/">Portfolio</a></li>
+        <li><a href="/posts/">Posts</a></li>
       </ul>
     </nav>
   </div>
 </footer>
 
-
   </div>
+  <script src="/js/site.js" defer></script>
 </body>
-
-<link rel="stylesheet" href=/lib/font-awesome/css/all.min.css>
-<script src=/lib/jquery/jquery.min.js></script>
-<script src=/js/main.js></script>
 </html>

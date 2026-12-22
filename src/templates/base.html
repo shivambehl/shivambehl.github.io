@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="canonical" href="{{canonical}}">
+  <link rel="describedby" type="text/markdown" href="/llms.txt">
+  <meta property="og:title" content="{{og_title}}">
+  <meta property="og:description" content="{{og_description}}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{og_url}}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{og_title}}">
+  <meta name="twitter:description" content="{{og_description}}">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/images/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/css/site.css">
+  {{json_ld}}
+</head>
+<body class="max-width mx-auto px3">
+  <div class="content py4">
+    {{header}}
+    {{content}}
+    {{footer}}
+  </div>
+  <script src="/js/site.js" defer></script>
+</body>
+</html>

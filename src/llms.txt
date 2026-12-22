@@ -1,0 +1,32 @@
+# Shivam Behl
+
+> Personal site and portfolio for Shivam Behl, Software Engineer II at Microsoft. Shivam builds dependable cloud services, backend platforms, distributed systems, and production observability.
+
+## Primary pages
+
+- [Home](https://shivambehl.github.io/): Professional summary, contact details, and primary profile.
+- [Portfolio](https://shivambehl.github.io/about/): Selected work in cloud systems, agentic AI alert automation, commerce platforms, and personal projects.
+- [Writing](https://shivambehl.github.io/posts/): Technical writing on concurrency, parallelism, Go profiling, and backend engineering.
+
+## Selected work
+
+- [Fashion Intelligence System](https://shivambehl.github.io/about/projects/fashion-intelligence/): Multi-modal fashion-trend prediction using e-commerce data, NLP, and computer vision; top-three national result at Flipkart GRiD.
+- [NARAD disaster-relief platform](https://shivambehl.github.io/about/projects/narad/): Disaster coordination platform built with Flask, SQL, and sentiment analysis; the work led to a 2021 SCIE publication.
+- [Concurrency and parallelism: insights and notes](https://www.linkedin.com/pulse/concurrency-parallelism-insightsnotes-shivam-behl-kgydc/): LinkedIn article on concurrent and parallel execution.
+- [Go profiling 0-1](https://www.linkedin.com/pulse/go-profiling-0-1-beginners-guide-analysing-your-codes-shivam-behl-znuxc/): LinkedIn beginner's guide to analysing Go program performance.
+
+## Topics
+
+- Distributed systems
+- Backend engineering
+- Cloud services
+- Microservices
+- Observability
+- Kubernetes
+- Agentic AI
+
+## Contact and profiles
+
+- [LinkedIn](https://www.linkedin.com/in/shivam1103/)
+- [GitHub](https://github.com/shivambehl)
+- [Email](mailto:shivambehl123@gmail.com)
