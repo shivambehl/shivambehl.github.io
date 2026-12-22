@@ -144,7 +144,8 @@ def json_ld_block(kind: str) -> str:
         "worksFor": {{ "@type": "Organization", "name": "Microsoft" }},
         "sameAs": [
           "https://github.com/shivambehl",
-          "https://www.linkedin.com/in/shivam1103/"
+          "https://www.linkedin.com/in/shivam1103/",
+          "https://x.com/shivambehl_"
         ],
         "knowsAbout": [
           "Distributed systems",
@@ -177,7 +178,8 @@ def json_ld_block(kind: str) -> str:
       "worksFor": {{ "@type": "Organization", "name": "Microsoft" }},
       "sameAs": [
         "https://github.com/shivambehl",
-        "https://www.linkedin.com/in/shivam1103/"
+        "https://www.linkedin.com/in/shivam1103/",
+        "https://x.com/shivambehl_"
       ]
     }}
   }}
